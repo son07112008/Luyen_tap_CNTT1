@@ -1,0 +1,44 @@
+
+* {
+    font-family: Arial;
+    color: #263746;
+    background-color: white;
+}
+
+h1 {
+    color: #145b50;
+    font-size: 28px;
+}
+
+h2 {
+    color: #145b50;
+    font-size: 20px;
+}
+
+img {
+    width: 300px;
+    height: 90px;
+}
+
+b {
+    color: #a33d2c;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 6px;
+}
+
+input {
+    width: 170px;
+}
+
+button {
+    background-color: #145b50;
+    color: white;
+    padding: 8px;
+}
